@@ -8,17 +8,17 @@
 
 ## Temel gostergeler
 
-- Medyan goruntulenme: 672
-- Medyan gunluk izlenme hizi: 18
-- En yuksek gunluk izlenme hizi: 28
+- Medyan goruntulenme: 673
+- Medyan gunluk izlenme hizi: 16
+- En yuksek gunluk izlenme hizi: 25
 - Kanal cesitliligi: 1.0
 
 ## Son 90 gunun en hizli videolari
 
 | # | Baslik | Kanal | Izlenme | Gunluk hiz | Sure | Video |
 |---|---|---|---:|---:|---:|---|
-| 1 | Mitoloji Nedir? Şifalı Bitkilerin Gizemli Tarihi #Shorts | Juicio a las Plantas | 1.2K | 28 | 0:29 | [Ac](https://www.youtube.com/watch?v=PsvoE7xSDzw) |
-| 2 | Tabağındaki Salata Aslında Neyi Anlatıyor? Bitki Totemlerinin Gizli Tarihi | SOSYOGONİ SOCİOGONY SOCİOGONİE СОЦИОГОНИЯ  | 134 | 9 | 25:15 | [Ac](https://www.youtube.com/watch?v=aHVgdoNDinI) |
+| 1 | Mitoloji Nedir? Şifalı Bitkilerin Gizemli Tarihi #Shorts | Juicio a las Plantas | 1.2K | 25 | 0:29 | [Ac](https://www.youtube.com/watch?v=PsvoE7xSDzw) |
+| 2 | Tabağındaki Salata Aslında Neyi Anlatıyor? Bitki Totemlerinin Gizli Tarihi | SOSYOGONİ SOCİOGONY SOCİOGONİE СОЦИОГОНИЯ  | 135 | 7 | 25:15 | [Ac](https://www.youtube.com/watch?v=aHVgdoNDinI) |
 
 ## Sonraki aksiyon
 
