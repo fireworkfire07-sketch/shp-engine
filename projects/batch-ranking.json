@@ -1,53 +1,53 @@
 [
   {
     "topic": "Psikoloji Hikayeleri",
-    "niche_score": 62,
+    "niche_score": 58,
     "decision": "TEST ET: 5-10 video ile format doğrulaması yap.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 525131,
-      "median_views_per_day": 23996,
-      "top_views_per_day": 103625,
+      "median_views": 429862,
+      "median_views_per_day": 21802,
+      "top_views_per_day": 93718,
       "channel_diversity": 0.72
     },
     "report": "projects/psikoloji-hikayeleri/report.md"
   },
   {
     "topic": "Yapay Zeka Haberleri",
-    "niche_score": 37,
+    "niche_score": 43,
     "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 318965,
-      "median_views_per_day": 6783,
-      "top_views_per_day": 48097,
-      "channel_diversity": 0.68
+      "median_views": 295159,
+      "median_views_per_day": 6409,
+      "top_views_per_day": 152748,
+      "channel_diversity": 0.56
     },
     "report": "projects/yapay-zeka-haberleri/report.md"
   },
   {
     "topic": "Gizemli Tarih",
-    "niche_score": 25,
+    "niche_score": 27,
     "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 19663,
-      "median_views_per_day": 952,
-      "top_views_per_day": 33723,
-      "channel_diversity": 0.84
+      "median_views": 34246,
+      "median_views_per_day": 1447,
+      "top_views_per_day": 45798,
+      "channel_diversity": 0.8
     },
     "report": "projects/gizemli-tarih/report.md"
   },
   {
     "topic": "Sıfırdan Zirveye",
-    "niche_score": 22,
+    "niche_score": 23,
     "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 66925,
-      "median_views_per_day": 1201,
-      "top_views_per_day": 50078,
-      "channel_diversity": 0.52
+      "median_views": 72610,
+      "median_views_per_day": 1354,
+      "top_views_per_day": 46295,
+      "channel_diversity": 0.56
     },
     "report": "projects/sfrdan-zirveye/report.md"
   },
@@ -57,9 +57,9 @@
     "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
     "videos_analyzed": 2,
     "metrics": {
-      "median_views": 673,
-      "median_views_per_day": 16,
-      "top_views_per_day": 25,
+      "median_views": 674,
+      "median_views_per_day": 15,
+      "top_views_per_day": 24,
       "channel_diversity": 1.0
     },
     "report": "projects/bitkilerin-gizli-tarihi/report.md"
