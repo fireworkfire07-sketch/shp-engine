@@ -1,14 +1,14 @@
 {
   "topic": "Bitkilerin Gizli Tarihi",
-  "created_at": "2026-12-07T18:25:41.971314+00:00",
+  "created_at": "2026-12-10T21:56:42.442970+00:00",
   "period_days": 90,
   "videos_analyzed": 2,
   "niche_score": 20,
   "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
   "metrics": {
     "median_views": 674,
-    "median_views_per_day": 15,
-    "top_views_per_day": 24,
+    "median_views_per_day": 14,
+    "top_views_per_day": 22,
     "channel_diversity": 1.0
   },
   "videos": [
@@ -18,7 +18,7 @@
       "channel": "Juicio a las Plantas",
       "published_at": "2026-10-17T17:44:47Z",
       "views": 1212,
-      "views_per_day": 24,
+      "views_per_day": 22,
       "likes": 10,
       "comments": 0,
       "duration_seconds": 29,
@@ -30,7 +30,7 @@
       "channel": "SOSYOGONİ SOCİOGONY SOCİOGONİE СОЦИОГОНИЯ ",
       "published_at": "2026-11-15T18:38:37Z",
       "views": 135,
-      "views_per_day": 6,
+      "views_per_day": 5,
       "likes": 2,
       "comments": 0,
       "duration_seconds": 1515,
