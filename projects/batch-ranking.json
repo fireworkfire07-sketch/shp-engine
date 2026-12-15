@@ -1,53 +1,53 @@
 [
   {
     "topic": "Psikoloji Hikayeleri",
-    "niche_score": 63,
+    "niche_score": 66,
     "decision": "TEST ET: 5-10 video ile format doğrulaması yap.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 448584,
-      "median_views_per_day": 26486,
-      "top_views_per_day": 128899,
-      "channel_diversity": 0.6
+      "median_views": 522014,
+      "median_views_per_day": 21569,
+      "top_views_per_day": 166347,
+      "channel_diversity": 0.8
     },
     "report": "projects/psikoloji-hikayeleri/report.md"
   },
   {
     "topic": "Yapay Zeka Haberleri",
-    "niche_score": 35,
+    "niche_score": 39,
     "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 278190,
-      "median_views_per_day": 6300,
-      "top_views_per_day": 93183,
-      "channel_diversity": 0.52
+      "median_views": 295261,
+      "median_views_per_day": 10071,
+      "top_views_per_day": 61535,
+      "channel_diversity": 0.64
     },
     "report": "projects/yapay-zeka-haberleri/report.md"
   },
   {
     "topic": "Gizemli Tarih",
-    "niche_score": 26,
+    "niche_score": 25,
     "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 35273,
-      "median_views_per_day": 727,
-      "top_views_per_day": 42174,
-      "channel_diversity": 0.8
+      "median_views": 22910,
+      "median_views_per_day": 1044,
+      "top_views_per_day": 38724,
+      "channel_diversity": 0.76
     },
     "report": "projects/gizemli-tarih/report.md"
   },
   {
     "topic": "Sıfırdan Zirveye",
-    "niche_score": 25,
+    "niche_score": 24,
     "decision": "BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış.",
     "videos_analyzed": 25,
     "metrics": {
-      "median_views": 68474,
-      "median_views_per_day": 2755,
-      "top_views_per_day": 43735,
-      "channel_diversity": 0.6
+      "median_views": 81130,
+      "median_views_per_day": 2504,
+      "top_views_per_day": 40590,
+      "channel_diversity": 0.56
     },
     "report": "projects/sfrdan-zirveye/report.md"
   },
@@ -58,8 +58,8 @@
     "videos_analyzed": 2,
     "metrics": {
       "median_views": 674,
-      "median_views_per_day": 14,
-      "top_views_per_day": 22,
+      "median_views_per_day": 13,
+      "top_views_per_day": 21,
       "channel_diversity": 1.0
     },
     "report": "projects/bitkilerin-gizli-tarihi/report.md"

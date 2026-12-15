@@ -2,11 +2,11 @@
 
 | Sıra | Niş | Puan | Karar | Medyan günlük izlenme | Rapor |
 |---:|---|---:|---|---:|---|
-| 1 | Psikoloji Hikayeleri | 63 | TEST ET: 5-10 video ile format doğrulaması yap. | 26486 | [Aç](projects/psikoloji-hikayeleri/report.md) |
-| 2 | Yapay Zeka Haberleri | 35 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 6300 | [Aç](projects/yapay-zeka-haberleri/report.md) |
-| 3 | Gizemli Tarih | 26 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 727 | [Aç](projects/gizemli-tarih/report.md) |
-| 4 | Sıfırdan Zirveye | 25 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 2755 | [Aç](projects/sfrdan-zirveye/report.md) |
-| 5 | Bitkilerin Gizli Tarihi | 20 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 14 | [Aç](projects/bitkilerin-gizli-tarihi/report.md) |
+| 1 | Psikoloji Hikayeleri | 66 | TEST ET: 5-10 video ile format doğrulaması yap. | 21569 | [Aç](projects/psikoloji-hikayeleri/report.md) |
+| 2 | Yapay Zeka Haberleri | 39 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 10071 | [Aç](projects/yapay-zeka-haberleri/report.md) |
+| 3 | Gizemli Tarih | 25 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 1044 | [Aç](projects/gizemli-tarih/report.md) |
+| 4 | Sıfırdan Zirveye | 24 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 2504 | [Aç](projects/sfrdan-zirveye/report.md) |
+| 5 | Bitkilerin Gizli Tarihi | 20 | BEKLET: Talep zayıf veya başarı birkaç kanalda toplanmış. | 13 | [Aç](projects/bitkilerin-gizli-tarihi/report.md) |
 
 ## Karar kuralı
 
