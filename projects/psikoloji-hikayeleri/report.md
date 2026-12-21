@@ -3,35 +3,35 @@
 **Konu:** Psikoloji Hikayeleri  
 **Donem:** Son 90 gun  
 **Analiz edilen video:** 25  
-**Nis puani:** **67/100**  
+**Nis puani:** **70/100**  
 **Karar:** **TEST ET: 5-10 video ile format doğrulaması yap.**
 
 ## Temel gostergeler
 
-- Medyan goruntulenme: 299.5K
-- Medyan gunluk izlenme hizi: 18.0K
-- En yuksek gunluk izlenme hizi: 267.7K
-- Kanal cesitliligi: 1.0
+- Medyan goruntulenme: 470.7K
+- Medyan gunluk izlenme hizi: 25.6K
+- En yuksek gunluk izlenme hizi: 171.7K
+- Kanal cesitliligi: 0.84
 
 ## Son 90 gunun en hizli videolari
 
 | # | Baslik | Kanal | Izlenme | Gunluk hiz | Sure | Video |
 |---|---|---|---:|---:|---:|---|
-| 1 | AYAH HABISIN KRIM ANAKNYA SAMPAI BELI LAGI #animasi #shorts #psikologi | Rasya | 1.2M | 267.7K | 1:27 | [Ac](https://www.youtube.com/watch?v=weDfcbKVX0w) |
-| 2 | भरोसा सिर्फ़ तुम पर है" — जब मुनीम ने छुट्टी माँगी तो... 🔐💔 #Psychology - #shorts #facts | Story Behind The Mind | 299.5K | 90.3K | 1:41 | [Ac](https://www.youtube.com/watch?v=1INM8Hc8iTo) |
-| 3 | 15 Saal Ka Sukoon Ek Subah Mein Khatam! 😱 Padosi Ne Aisa Kya Kiya? 💔 | ArshadAi | 654.2K | 88.1K | 1:20 | [Ac](https://www.youtube.com/watch?v=xO5GuCs6VKQ) |
-| 4 | Bir imam, üç müzisyen... | Bekir Develi | 2.4M | 70.0K | 1:19 | [Ac](https://www.youtube.com/watch?v=ZiRcWQXkZfw) |
-| 5 | Dünyanın En Uzun Kadını Rümeysa Gelgi'nin Özel Uçuş Hikayesi - Doç. Dr. Eda Sünnetçi | Sağlık Notları | 5.4M | 66.2K | 0:39 | [Ac](https://www.youtube.com/watch?v=egIz2Gd53wU) |
-| 6 | Kırk Yıl Kör Sandılar, Cenazede Bastonu Bıraktı | Söylence Dede | 505.2K | 42.9K | 1:25 | [Ac](https://www.youtube.com/watch?v=DVE9Pekl4Wo) |
-| 7 | Demirci ve Kral Hikâyesi - Gün Doğmadan Neler Doğar? #shorts | Kronik Fıkra | 2.2M | 42.2K | 0:20 | [Ac](https://www.youtube.com/watch?v=Ix91W-lE3GE) |
-| 8 | Psychology of Antifragility: Hate Ko Apni Kamyabi Ki Seedhi Kaise Banayein? 🧠 | Unkahi Truth | 245.9K | 41.3K | 1:12 | [Ac](https://www.youtube.com/watch?v=tm-65L1I4B8) |
-| 9 | DİYET - Kolunu kurtardığı adama iyiliğini her gün başına kaktı… | Zihnin Arka Odası | 94.8K | 35.3K | 1:52 | [Ac](https://www.youtube.com/watch?v=_eGiEaGnuao) |
-| 10 | भेड़िये की जान बचाई… फिर सारस के साथ क्या हुआ? 🐺😳 #Shorts | PsychologyXplained | 528.7K | 26.1K | 1:28 | [Ac](https://www.youtube.com/watch?v=rdTadxDjA18) |
-| 11 | Annemin İstanbul'da Pazar Bulma Taktiği 😂 - Komik Anne Hikayeleri | Nurgül kanat | 94.1K | 22.1K | 0:24 | [Ac](https://www.youtube.com/watch?v=sud7dT5d2PQ) |
-| 12 | Namaz Kılan Eşkiya - Adem Topal Büyüklerin İzinde | HU SOHBET | 484.1K | 19.5K | 1:28 | [Ac](https://www.youtube.com/watch?v=QRJg7pet3fk) |
-| 13 | The Crow That Couldn't LET GO #psychology #grudge #shorts | Unlearn | 131.5K | 18.0K | 1:24 | [Ac](https://www.youtube.com/watch?v=FOwZxDo3z9w) |
-| 14 | Pilavcı Haluk Baba'nın Hayat Hikayesi Maf Yapım'da! | Maf Yapım | 684.2K | 16.8K | 0:36 | [Ac](https://www.youtube.com/watch?v=gqxi5FfqujI) |
-| 15 | Umutlarını Yeşertecek Olay @Mehmedyildiz | Hayalhanem | 672.6K | 16.1K | 0:53 | [Ac](https://www.youtube.com/watch?v=co7kweF8Ipc) |
+| 1 | AYAH HABISIN KRIM ANAKNYA SAMPAI BELI LAGI #animasi #shorts #psikologi | Rasya | 1.5M | 171.7K | 1:27 | [Ac](https://www.youtube.com/watch?v=weDfcbKVX0w) |
+| 2 | அவர்கள் இல்லாதபோதுதான் அதன் மதிப்பு புரிகிறது #shorts | suryavlog | 599.8K | 109.0K | 1:20 | [Ac](https://www.youtube.com/watch?v=L71h8B1jM7k) |
+| 3 | Zenginlik, Başarı, Sevgi Sence Hangisi? | 𝒁𝒊𝒉𝒊𝒏𝒅𝒆𝒏 𝑲𝒂𝒍𝒃𝒆 | 656.1K | 107.0K | 1:16 | [Ac](https://www.youtube.com/watch?v=-gl5zCYnCLs) |
+| 4 | Dünyanın En Uzun Kadını Rümeysa Gelgi'nin Özel Uçuş Hikayesi - Doç. Dr. Eda Sünnetçi | Sağlık Notları | 5.6M | 65.2K | 0:39 | [Ac](https://www.youtube.com/watch?v=egIz2Gd53wU) |
+| 5 | Bir imam, üç müzisyen... | Bekir Develi | 2.4M | 64.7K | 1:19 | [Ac](https://www.youtube.com/watch?v=ZiRcWQXkZfw) |
+| 6 | Bir öğretmen ve öğrenci arasında geçen duygusal hikaye | Efe KOÇ | 295.5K | 50.5K | 0:59 | [Ac](https://www.youtube.com/watch?v=qZr0M8XcdCQ) |
+| 7 | अधूरे प्यार का घातक नशा - Hindi Story #Shorts | Never Quit | 1.1M | 42.2K | 1:19 | [Ac](https://www.youtube.com/watch?v=We-CgJdhcho) |
+| 8 | Demirci ve Kral Hikâyesi - Gün Doğmadan Neler Doğar? #shorts | Kronik Fıkra | 2.2M | 39.2K | 0:20 | [Ac](https://www.youtube.com/watch?v=Ix91W-lE3GE) |
+| 9 | DİYET - Kolunu kurtardığı adama iyiliğini her gün başına kaktı… | Zihnin Arka Odası | 251.3K | 37.2K | 1:52 | [Ac](https://www.youtube.com/watch?v=_eGiEaGnuao) |
+| 10 | Anlam veremediğimiz davranışlar, bambaşka hikâyeler... | Bekir Develi | 261.8K | 32.5K | 1:09 | [Ac](https://www.youtube.com/watch?v=HumEMjMGuk0) |
+| 11 | Kırk Yıl Kör Sandılar, Cenazede Bastonu Bıraktı | Söylence Dede | 505.5K | 31.9K | 1:25 | [Ac](https://www.youtube.com/watch?v=DVE9Pekl4Wo) |
+| 12 | Quisieron enterrarlo vivo, pero hizo algo increíble 😳 | Camiloclip | 321.1K | 30.3K | 1:17 | [Ac](https://www.youtube.com/watch?v=xH9xXtJKt04) |
+| 13 | Psychology of Antifragility: Hate Ko Apni Kamyabi Ki Seedhi Kaise Banayein? 🧠 | Unkahi Truth | 257.1K | 25.6K | 1:12 | [Ac](https://www.youtube.com/watch?v=tm-65L1I4B8) |
+| 14 | भेड़िये की जान बचाई… फिर सारस के साथ क्या हुआ? 🐺😳 #Shorts | PsychologyXplained | 531.8K | 21.9K | 1:28 | [Ac](https://www.youtube.com/watch?v=rdTadxDjA18) |
+| 15 | Namaz Kılan Eşkiya - Adem Topal Büyüklerin İzinde | HU SOHBET | 487.0K | 16.8K | 1:28 | [Ac](https://www.youtube.com/watch?v=QRJg7pet3fk) |
 
 ## Sonraki aksiyon
 
