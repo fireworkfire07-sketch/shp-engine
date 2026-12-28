@@ -3,35 +3,35 @@
 **Konu:** Yapay Zeka Haberleri  
 **Donem:** Son 90 gun  
 **Analiz edilen video:** 25  
-**Nis puani:** **60/100**  
+**Nis puani:** **59/100**  
 **Karar:** **TEST ET: 5-10 video ile format doğrulaması yap.**
 
 ## Temel gostergeler
 
-- Medyan goruntulenme: 349.6K
-- Medyan gunluk izlenme hizi: 10.9K
-- En yuksek gunluk izlenme hizi: 238.8K
-- Kanal cesitliligi: 0.68
+- Medyan goruntulenme: 401.0K
+- Medyan gunluk izlenme hizi: 10.7K
+- En yuksek gunluk izlenme hizi: 208.5K
+- Kanal cesitliligi: 0.8
 
 ## Son 90 gunun en hizli videolari
 
 | # | Baslik | Kanal | Izlenme | Gunluk hiz | Sure | Video |
 |---|---|---|---:|---:|---:|---|
-| 1 | Yapay zeka akademinin sonunu mu getirdi? / Prof. Dr. Behçet Özkara & Fatih Altaylı - Teke Tek Bilim | Teke Tek Bilim | 1.0M | 238.8K | 76:38 | [Ac](https://www.youtube.com/watch?v=Uc7HGPb7IMo) |
-| 2 | Yapay zeka fotoğrafa 2 milyon lira #atvhaber | atv Haber | 222.0K | 113.6K | 0:52 | [Ac](https://www.youtube.com/watch?v=0uDFwgKZM-0) |
-| 3 | Bu Hafta Dünya Değişti - Kriptografi ve Yapay Zeka | Bebar Bilim | 724.4K | 34.6K | 22:30 | [Ac](https://www.youtube.com/watch?v=Q3Q526CvRUg) |
-| 4 | META AKILLI GÖZLÜĞÜ KULLANARAK SATRANÇTA HİLE YAPTI #raybanmeta #yapayzeka #gözlük #satranç #keşfet | Günün Habercisi | 1.9M | 32.5K | 1:38 | [Ac](https://www.youtube.com/watch?v=qhS0fhw176I) |
-| 5 | Yapay Zeka İnsanı Geçti! Ertan Özyiğit'ten Korkutan Uyarılar! Tehlikeli Eşik Çoktan Aşıldı! | SÖZCÜ Televizyonu | 154.5K | 32.3K | 51:18 | [Ac](https://www.youtube.com/watch?v=TS5IPYjgtwQ) |
-| 6 | Yapay zeka: ‘İnsanlığın yaklaştığı en tehlikeli şey’ I Fayn - Buradan Başla | Fayn | 383.6K | 31.5K | 22:11 | [Ac](https://www.youtube.com/watch?v=k4i6ZgUXV8o) |
-| 7 | Yapay Zekâ Bizi Aptallaştırmıyor, Daha Kötüsünü Yapıyor | Barış Özcan | 1.1M | 26.4K | 17:42 | [Ac](https://www.youtube.com/watch?v=3ICnOhdtuUs) |
-| 8 | Yapay zeka sandık, gerçek insan çıktı! | Show Ana Haber | 440.3K | 26.2K | 1:57 | [Ac](https://www.youtube.com/watch?v=m69ST8ojdls) |
-| 9 | Dijital İsyan Başladı Mı?: 700 Yapay Zeka Ajanı Kontrolden Çıktı! | Gerçeği Bul | 763.2K | 22.5K | 28:06 | [Ac](https://www.youtube.com/watch?v=q9OfQfiPrP8) |
-| 10 | Yapay zeka 2030'da insanlığı yok edecek mi? / Prof. Dr. Emre Onur Kahya & Fatih Altaylı | Teke Tek Bilim | 1.2M | 13.3K | 81:06 | [Ac](https://www.youtube.com/watch?v=qp0k-ak7f7c) |
-| 11 | Yapay zeka Hugging Face'i nasıl hackledi? / Prof. Dr. Emre Onur Kahya & Fatih Altaylı | Teke Tek Bilim | 1.1M | 12.5K | 1:48 | [Ac](https://www.youtube.com/watch?v=aCB1NGFv5bg) |
-| 12 | Yapay Zeka 90 Yıllık Problemi 88 Saatte Çözdü mü? | Barış Özcan | 1.0M | 11.4K | 27:53 | [Ac](https://www.youtube.com/watch?v=nyP2Fbd80K4) |
-| 13 | İnsanlığın 30 Yılı mı Kaldı? Mete Yarar ve Ertan Özyiğit'ten Çarpıcı Uyarılar! - TGRT Haber | TGRT Haber TV | 204.9K | 10.9K | 44:31 | [Ac](https://www.youtube.com/watch?v=gsSmwc-R6uo) |
-| 14 | Yapay Zeka Krizi Büyüyor! ABD'li Anne İsyan Etti: "ChatGPT Oğluma Ölüm Planı Yaptı" | CNN TÜRK | 509.6K | 9.8K | 8:49 | [Ac](https://www.youtube.com/watch?v=24VgJU9U48Y) |
-| 15 | ÖZEL HABER – Sanal medyanın ünlü sesi yapay zeka ürünü değil onun sesi - atv Ana Haber 21 Kasım 2026 | atv Haber | 311.7K | 9.5K | 2:54 | [Ac](https://www.youtube.com/watch?v=rSbsHDuxktA) |
+| 1 | Sam Altman'dan Acil Çağrı - Yapay Zekayı Sınırlayın! | Bebar Bilim | 839.0K | 208.5K | 20:02 | [Ac](https://www.youtube.com/watch?v=fvkCOlB_uOo) |
+| 2 | Yapay zeka akademinin sonunu mu getirdi? / Prof. Dr. Behçet Özkara & Fatih Altaylı - Teke Tek Bilim | Teke Tek Bilim | 1.4M | 167.7K | 76:38 | [Ac](https://www.youtube.com/watch?v=Uc7HGPb7IMo) |
+| 3 | Türkiye Müge Anlı'ya çıkan kadını konuşuyor! | DW Türkçe | 401.0K | 79.0K | 1:04 | [Ac](https://www.youtube.com/watch?v=U5615OQShzY) |
+| 4 | 2030'da Ne Olacak? Makineler Hazır, Biz Değiliz | Bebar Bilim | 1.2M | 41.7K | 28:19 | [Ac](https://www.youtube.com/watch?v=ymneITHU99o) |
+| 5 | META AKILLI GÖZLÜĞÜ KULLANARAK SATRANÇTA HİLE YAPTI #raybanmeta #yapayzeka #gözlük #satranç #keşfet | Günün Habercisi | 1.9M | 30.4K | 1:38 | [Ac](https://www.youtube.com/watch?v=qhS0fhw176I) |
+| 6 | Bu Hafta Dünya Değişti - Kriptografi ve Yapay Zeka | Bebar Bilim | 731.9K | 29.3K | 22:30 | [Ac](https://www.youtube.com/watch?v=Q3Q526CvRUg) |
+| 7 | Yapay zeka sandık, gerçek insan çıktı! | Show Ana Haber | 578.7K | 27.7K | 1:57 | [Ac](https://www.youtube.com/watch?v=m69ST8ojdls) |
+| 8 | Yapay Genel Zeka Geldiğinde Sen Ne Yapacaksın? | Evrim Ağacı | 1.7M | 25.9K | 33:00 | [Ac](https://www.youtube.com/watch?v=Ec9jyLqYpxg) |
+| 9 | Yapay zeka: ‘İnsanlığın yaklaştığı en tehlikeli şey’ I Fayn - Buradan Başla | Fayn | 420.0K | 25.8K | 22:11 | [Ac](https://www.youtube.com/watch?v=k4i6ZgUXV8o) |
+| 10 | Yapay Zekâ Bizi Aptallaştırmıyor, Daha Kötüsünü Yapıyor | Barış Özcan | 1.1M | 24.2K | 17:42 | [Ac](https://www.youtube.com/watch?v=3ICnOhdtuUs) |
+| 11 | Dijital İsyan Başladı Mı?: 700 Yapay Zeka Ajanı Kontrolden Çıktı! | Gerçeği Bul | 796.8K | 21.0K | 28:06 | [Ac](https://www.youtube.com/watch?v=q9OfQfiPrP8) |
+| 12 | Yapay Zeka İnsanı Geçti! Ertan Özyiğit'ten Korkutan Uyarılar! Tehlikeli Eşik Çoktan Aşıldı! | SÖZCÜ Televizyonu | 184.2K | 20.8K | 51:18 | [Ac](https://www.youtube.com/watch?v=TS5IPYjgtwQ) |
+| 13 | Gerçek İnsan mı, Yapay Zekâ mı? | Herkese Anlat | 257.7K | 10.7K | 0:26 | [Ac](https://www.youtube.com/watch?v=U6zYtYPBNs8) |
+| 14 | İnsanlığın 30 Yılı mı Kaldı? Mete Yarar ve Ertan Özyiğit'ten Çarpıcı Uyarılar! - TGRT Haber | TGRT Haber TV | 212.2K | 9.3K | 44:31 | [Ac](https://www.youtube.com/watch?v=gsSmwc-R6uo) |
+| 15 | Yapay Zeka Krizi Büyüyor! ABD'li Anne İsyan Etti: "ChatGPT Oğluma Ölüm Planı Yaptı" | CNN TÜRK | 509.9K | 9.1K | 8:49 | [Ac](https://www.youtube.com/watch?v=24VgJU9U48Y) |
 
 ## Sonraki aksiyon
 
